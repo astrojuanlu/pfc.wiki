@@ -1,6 +1,9 @@
 Installation instructions: http://canal.etsin.upm.es/aquagpusph/wiki/index.php/Install
 
-**Note**: Installing `ocl-icd-opencl-dev` will try to remove ` nvidia-libopencl1-331 nvidia-libopencl1-340 nvidia-opencl-dev`, so **don't** install it (see [Make-OpenCL-work](Make-OpenCL-work)).
+Notes:
+
+* Installing `ocl-icd-opencl-dev` will try to remove ` nvidia-libopencl1-331 nvidia-libopencl1-340 nvidia-opencl-dev`, so **don't** install it (see [Make-OpenCL-work](Make-OpenCL-work)).
+* One package missing: `python-vtk`.
 
 There's some bug in FindPython.cmake so I had to explicitely set the `PYTHON_EXECUTABLE`:
 
